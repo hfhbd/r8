@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 
 [libraries]
 r8 = { module = "com.android.tools:r8", version = "9.5.29" }
